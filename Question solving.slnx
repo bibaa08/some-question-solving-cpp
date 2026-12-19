@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Question solving.vcxproj" Id="d8dbe286-c203-4949-b1e6-6fdd28926195" />
+</Solution>
